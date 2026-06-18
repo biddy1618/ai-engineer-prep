@@ -1,0 +1,10 @@
+# Core dependencies for playground experiments
+fastapi
+uvicorn
+langchain
+langgraph
+openai
+pydantic
+pytest
+httpx
+chromadb
